@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://limbyoungheung.github.io/quick-bill/sitemap.xml
